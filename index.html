@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechSapana — Turning Dreams Into Digital Reality</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
+    rel="stylesheet">
+  <meta name="claude:search"
+    content="TechSapana agency home page with an animated logo intro, pointer-following spotlights, laptop and phone mockups and a filterable gallery of recent client websites.">
+  <link rel="icon" href="/assets/images/favicon.png">
+  <script>
+    (() => {
+      const p = location.pathname;
+      const isHome = p === '/' || p === '/index.html';
+      if (!isHome) return;
+      let s; try { s = sessionStorage.seen; sessionStorage.seen = 1 } catch (e) { }
+      const r = performance.getEntriesByType('navigation')[0]?.type === 'reload', R = document.documentElement;
+      if ((!s || r) && !location.hash && !matchMedia('(prefers-reduced-motion:reduce)').matches) { history.scrollRestoration = 'manual'; R.classList.add('intro'); setTimeout(() => window.go || R.classList.remove('intro'), 8000) }
+    })();
+  </script>
+</head>
+
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
+</html>
