@@ -10,26 +10,6 @@ export const LIVE_PROJECTS = [
     impact: 'Global bookings across Nepal & abroad',
   },
   {
-    key: 'nepalfrontiertreks',
-    name: 'Nepal Frontier Treks',
-    category: 'Trekking & Tourism',
-    domain: 'nepalfrontiertreks.com',
-    tech: ['Next.js', 'React', 'Tailwind CSS'],
-    summary:
-      'Modern trekking portal engineered for Core Web Vitals, international SEO visibility, and seamless expedition discovery.',
-    impact: 'Lightning-fast itinerary exploration',
-  },
-  {
-    key: 'gonepaltravels',
-    name: 'Go Nepal Expedition',
-    category: 'Trekking & Tourism',
-    domain: 'gonepaltravels.com',
-    tech: ['Tours & vehicle rental', 'Booking UX'],
-    summary:
-      'Complete tourism and vehicle rental platform designed to simplify tour package browsing and direct customer inquiries.',
-    impact: 'Streamlined travel & fleet booking',
-  },
-  {
     key: 'timexnepal',
     name: 'TIME-X Nepal',
     category: 'Online Stores',
@@ -58,6 +38,26 @@ export const LIVE_PROJECTS = [
     summary:
       'Custom digital printing platform enabling fast service discovery, streamlined order scoping, and reliable turnaround communication.',
     impact: 'Automated print order experience',
+  },
+  {
+    key: 'nepalfrontiertreks',
+    name: 'Nepal Frontier Treks',
+    category: 'Trekking & Tourism',
+    domain: 'nepalfrontiertreks.com',
+    tech: ['Next.js', 'React', 'Tailwind CSS'],
+    summary:
+      'Modern trekking portal engineered for Core Web Vitals, international SEO visibility, and seamless expedition discovery.',
+    impact: 'Lightning-fast itinerary exploration',
+  },
+  {
+    key: 'gonepaltravels',
+    name: 'Go Nepal Expedition',
+    category: 'Trekking & Tourism',
+    domain: 'gonepaltravels.com',
+    tech: ['Tours & vehicle rental', 'Booking UX'],
+    summary:
+      'Complete tourism and vehicle rental platform designed to simplify tour package browsing and direct customer inquiries.',
+    impact: 'Streamlined travel & fleet booking',
   },
 ]
 

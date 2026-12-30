@@ -2,6 +2,7 @@ import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import { SubPageHeader } from '../components/Header'
 import { SubPageFooter } from '../components/Footer'
+import PageHero from '../components/PageHero'
 import LiveDemosSection from '../components/LiveDemosSection'
 import { useScrollReveal } from '../hooks/useScrollReveal'
 
@@ -92,37 +93,30 @@ export default function ServicesPage() {
 
       <main className="flex-1">
         {/* HERO */}
-        <section className="hero-gradient-mesh border-b border-outline-variant py-10 sm:py-14 lg:py-20">
-          <div className="max-w-7xl mx-auto px-page-margin flex flex-col gap-6">
-            <span className="inline-flex w-fit items-center gap-2 px-3 py-1.5 rounded-full bg-surface-container/90 border border-outline-variant font-label text-label-md text-accent-soft uppercase">
-              <span className="w-2 h-2 rounded-full bg-accent-soft"></span>
-              OUR SERVICES
-            </span>
-            <h1 className="font-display text-display-lg-mobile lg:text-display-lg text-on-surface max-w-4xl text-balance">
-              Web, Software, AI &amp;{' '}
-              <span className="text-accent-soft">Digital Growth Solutions.</span>
-            </h1>
-            <p className="font-body text-body-lg text-on-surface-variant max-w-2xl leading-relaxed">
-              End-to-end engineering and digital marketing capabilities built to elevate your brand,
-              automate operations, and drive measurable revenue.
-            </p>
-            <div className="flex flex-wrap gap-3 pt-2">
-              <a
-                href="#live-demos"
-                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-primary hover:bg-accent text-on-primary font-label text-label-lg transition-colors shadow-lg shadow-primary/25"
-              >
-                <span>View Live Demos</span>
-                <span className="material-symbols-outlined text-[18px]">arrow_downward</span>
-              </a>
-              <Link
-                to="/contact#contact-form"
-                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-surface-container hover:bg-surface-container-high border border-outline text-on-surface font-label text-label-lg transition-colors"
-              >
-                <span>Request a Quote</span>
-              </Link>
-            </div>
-          </div>
-        </section>
+        <PageHero
+          eyebrow="OUR SERVICES"
+          title="Web, Software, AI &"
+          highlight="Digital Growth Solutions."
+          subtitle="End-to-end engineering and digital marketing capabilities built to elevate your brand, automate operations, and drive measurable revenue."
+          botLabel="Ready to build"
+          botHoverLabel="Let's scope it! ⚡"
+          botBadgeTop="AI & Automation"
+          botBadgeBottom="Fast Delivery"
+        >
+          <a
+            href="#live-demos"
+            className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-primary hover:bg-accent text-on-primary font-label text-label-lg transition-colors shadow-lg shadow-primary/25"
+          >
+            <span>View Live Demos</span>
+            <span className="material-symbols-outlined text-[18px]">arrow_downward</span>
+          </a>
+          <Link
+            to="/contact#contact-form"
+            className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-surface-container hover:bg-surface-container-high border border-outline text-on-surface font-label text-label-lg transition-colors"
+          >
+            <span>Request a Quote</span>
+          </Link>
+        </PageHero>
 
         {/* DETAILED SERVICES */}
         <section className="py-12 sm:py-16 lg:py-20 bg-surface border-b border-outline-variant">

@@ -2,6 +2,7 @@ import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import { SubPageHeader } from '../components/Header'
 import { SubPageFooter } from '../components/Footer'
+import PageHero from '../components/PageHero'
 import { useScrollReveal } from '../hooks/useScrollReveal'
 
 const FOOTER_LINKS = [
@@ -79,38 +80,30 @@ export default function AboutPage() {
 
       <main className="flex-1">
         {/* HERO */}
-        <section className="hero-gradient-mesh border-b border-outline-variant py-10 sm:py-14 lg:py-20">
-          <div className="max-w-7xl mx-auto px-page-margin flex flex-col gap-6">
-            <span className="inline-flex w-fit items-center gap-2 px-3 py-1.5 rounded-full bg-surface-container/90 border border-outline-variant font-label text-label-md text-accent-soft uppercase">
-              <span className="w-2 h-2 rounded-full bg-accent-soft"></span>
-              ABOUT TECHSAPANA
-            </span>
-            <h1 className="font-display text-display-lg-mobile lg:text-display-lg text-on-surface max-w-4xl text-balance">
-              Engineering &amp; Digital Craft Studio{' '}
-              <span className="text-accent-soft">Built in Nepal.</span>
-            </h1>
-            <p className="font-body text-body-lg text-on-surface-variant max-w-2xl leading-relaxed">
-              Headquartered in Kathmandu with global delivery across Nepal, the USA, and Australia,
-              TechSapana partners with ambitious founders and enterprises to build resilient
-              software, modern websites, and AI solutions engineered for real growth.
-            </p>
-            <div className="flex flex-wrap gap-3 pt-2">
-              <a
-                href="#founder"
-                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-primary hover:bg-accent text-on-primary font-label text-label-lg transition-colors shadow-lg shadow-primary/25"
-              >
-                <span>Message from CEO</span>
-                <span className="material-symbols-outlined text-[18px]">arrow_downward</span>
-              </a>
-              <a
-                href="#team"
-                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-surface-container hover:bg-surface-container-high border border-outline text-on-surface font-label text-label-lg transition-colors"
-              >
-                <span>Meet Our Team</span>
-              </a>
-            </div>
-          </div>
-        </section>
+        <PageHero
+          eyebrow="ABOUT TECHSAPANA"
+          title="Engineering & Digital Craft Studio"
+          highlight="Built in Nepal."
+          subtitle="Headquartered in Kathmandu with global delivery across Nepal, the USA, and Australia, TechSapana partners with ambitious founders and enterprises to build resilient software, modern websites, and AI solutions engineered for real growth."
+          botLabel="Kathmandu HQ"
+          botHoverLabel="Nice to meet you! 🚀"
+          botBadgeTop="50+ Projects"
+          botBadgeBottom="3 Global Regions"
+        >
+          <a
+            href="#founder"
+            className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-primary hover:bg-accent text-on-primary font-label text-label-lg transition-colors shadow-lg shadow-primary/25"
+          >
+            <span>Message from CEO</span>
+            <span className="material-symbols-outlined text-[18px]">arrow_downward</span>
+          </a>
+          <a
+            href="#team"
+            className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-surface-container hover:bg-surface-container-high border border-outline text-on-surface font-label text-label-lg transition-colors"
+          >
+            <span>Meet Our Team</span>
+          </a>
+        </PageHero>
 
         {/* STORY & STATS */}
         <section

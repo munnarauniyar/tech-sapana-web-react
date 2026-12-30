@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { SubPageHeader } from '../components/Header'
 import { SubPageFooter } from '../components/Footer'
+import PageHero from '../components/PageHero'
 import { CONTACT_INFO } from '../data/siteData'
 
 const FOOTER_LINKS = [
@@ -30,21 +31,16 @@ export default function ContactPage() {
 
       <main className="flex-1">
         {/* HERO */}
-        <section className="hero-gradient-mesh border-b border-outline-variant py-10 sm:py-14 lg:py-20">
-          <div className="max-w-7xl mx-auto px-page-margin flex flex-col gap-6">
-            <span className="inline-flex w-fit items-center gap-2 px-3 py-1.5 rounded-full bg-surface-container/90 border border-outline-variant font-label text-label-md text-accent-soft uppercase">
-              <span className="w-2 h-2 rounded-full bg-accent-soft"></span>
-              START YOUR PROJECT
-            </span>
-            <h1 className="font-display text-display-lg-mobile lg:text-display-lg text-on-surface max-w-3xl">
-              Let&apos;s Build <span className="text-accent-soft">Together.</span>
-            </h1>
-            <p className="font-body text-body-lg text-on-surface-variant max-w-2xl">
-              Tell us about your website, custom software, AI workflow, or digital marketing goals.
-              Our Kathmandu engineering &amp; growth team responds within 24 hours.
-            </p>
-          </div>
-        </section>
+        <PageHero
+          eyebrow="START YOUR PROJECT"
+          title="Let's Build"
+          highlight="Together."
+          subtitle="Tell us about your website, custom software, AI workflow, or digital marketing goals. Our Kathmandu engineering & growth team responds within 24 hours."
+          botLabel="Replies < 24h"
+          botHoverLabel="Say hello! 💬"
+          botBadgeTop="Free Scoping"
+          botBadgeBottom="Sun – Fri"
+        />
 
         {/* CONTACT FORM + DETAILS */}
         <section className="py-12 sm:py-16 lg:py-20 bg-surface-container-low border-b border-outline-variant">

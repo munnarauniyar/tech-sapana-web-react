@@ -44,6 +44,7 @@ export default function App() {
         <Route path="/work" element={<WorkPage />} />
         <Route path="/work.html" element={<WorkPage />} />
         <Route path="/services" element={<ServicesPage />} />
+        <Route path="/services/:slug" element={<ServicesPage />} />
         <Route path="/services.html" element={<ServicesPage />} />
         <Route path="/blog" element={<BlogPage />} />
         <Route path="/blog.html" element={<BlogPage />} />

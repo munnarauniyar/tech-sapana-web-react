@@ -6,11 +6,11 @@ const S = 'Online Stores'
 
 const WORKS = [
   { key: 'brotherholidays', name: 'Brothers Holidays', category: T, domain: 'brotherholidays.com', tech: ['Trek & tour booking'] },
-  { key: 'nepalfrontiertreks', name: 'Nepal Frontier Treks', category: T, domain: 'nepalfrontiertreks.com', tech: ['Next.js', 'React'] },
-  { key: 'gonepaltravels', name: 'Go Nepal Expedition', category: T, domain: 'gonepaltravels.com', tech: ['Tours & vehicle rental'] },
   { key: 'timexnepal', name: 'TIME-X Nepal', category: S, domain: 'www.timexnepal.com', tech: ['Online watch store'] },
   { key: 'happypets', name: 'Happypets', category: S, domain: 'www.happypets.com.np', tech: ['Next.js', 'React'] },
   { key: 'iprintrush', name: 'iPrintRush', category: 'Printing', domain: 'www.iprintrush.com', tech: ['Next.js', 'React'] },
+  { key: 'nepalfrontiertreks', name: 'Nepal Frontier Treks', category: T, domain: 'nepalfrontiertreks.com', tech: ['Next.js', 'React'] },
+  { key: 'gonepaltravels', name: 'Go Nepal Expedition', category: T, domain: 'gonepaltravels.com', tech: ['Tours & vehicle rental'] },
 ]
 
 const FILTERS = [

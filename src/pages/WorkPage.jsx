@@ -2,6 +2,7 @@ import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import { SubPageHeader } from '../components/Header'
 import { SubPageFooter } from '../components/Footer'
+import PageHero from '../components/PageHero'
 import LiveDemosSection from '../components/LiveDemosSection'
 import { useScrollReveal } from '../hooks/useScrollReveal'
 
@@ -25,21 +26,16 @@ export default function WorkPage() {
       <SubPageHeader />
 
       <main className="flex-1">
-        <section className="hero-gradient-mesh border-b border-outline-variant py-10 sm:py-14 lg:py-20">
-          <div className="max-w-7xl mx-auto px-page-margin flex flex-col gap-6">
-            <span className="inline-flex w-fit items-center gap-2 px-3 py-1.5 rounded-full bg-surface-container/90 border border-outline-variant font-label text-label-md text-accent-soft uppercase">
-              <span className="w-2 h-2 rounded-full bg-accent-soft"></span>
-              PORTFOLIO &amp; CASE STUDIES
-            </span>
-            <h1 className="font-display text-display-lg-mobile lg:text-display-lg text-on-surface max-w-4xl text-balance">
-              Work That <span className="text-accent-soft">Shows Results.</span>
-            </h1>
-            <p className="font-body text-body-lg text-on-surface-variant max-w-2xl">
-              Selected live websites, custom software platforms, and digital commerce experiences
-              engineered by TechSapana for clients across Nepal, the USA, and Australia.
-            </p>
-          </div>
-        </section>
+        <PageHero
+          eyebrow="PORTFOLIO & CASE STUDIES"
+          title="Work That"
+          highlight="Shows Results."
+          subtitle="Selected live websites, custom software platforms, and digital commerce experiences engineered by TechSapana for clients across Nepal, the USA, and Australia."
+          botLabel="Live demos ready"
+          botHoverLabel="Check our work! ✨"
+          botBadgeTop="6+ Live Sites"
+          botBadgeBottom="5.0 ★ Rated"
+        />
 
         <LiveDemosSection
           id="demos"

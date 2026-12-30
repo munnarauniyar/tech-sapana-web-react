@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { SubPageHeader } from '../components/Header'
 import { SubPageFooter } from '../components/Footer'
+import PageHero from '../components/PageHero'
 import { BLOG_POSTS } from '../data/siteData'
 import { useScrollReveal } from '../hooks/useScrollReveal'
 
@@ -34,21 +35,16 @@ export default function BlogPage() {
 
       <main className="flex-1">
         {/* HERO */}
-        <section className="hero-gradient-mesh border-b border-outline-variant py-10 sm:py-14 lg:py-20">
-          <div className="max-w-7xl mx-auto px-page-margin flex flex-col gap-6">
-            <span className="inline-flex w-fit items-center gap-2 px-3 py-1.5 rounded-full bg-surface-container/90 border border-outline-variant font-label text-label-md text-accent-soft uppercase">
-              <span className="w-2 h-2 rounded-full bg-accent-soft"></span>
-              INSIGHTS &amp; ENGINEERING
-            </span>
-            <h1 className="font-display text-display-lg-mobile lg:text-display-lg text-on-surface max-w-3xl">
-              TechSapana <span className="text-accent-soft">Journal</span>
-            </h1>
-            <p className="font-body text-body-lg text-on-surface-variant max-w-2xl">
-              Practical articles on software architecture, AI workflows, technical SEO, UI/UX
-              design, and building a career in modern technology.
-            </p>
-          </div>
-        </section>
+        <PageHero
+          eyebrow="INSIGHTS & ENGINEERING"
+          title="TechSapana"
+          highlight="Journal"
+          subtitle="Practical articles on software architecture, AI workflows, technical SEO, UI/UX design, and building a career in modern technology."
+          botLabel="6 Articles Live"
+          botHoverLabel="Happy reading! 📚"
+          botBadgeTop="Tech & AI"
+          botBadgeBottom="Fresh Insights"
+        />
 
         {/* FEATURED POST */}
         <section className="py-10 sm:py-14 lg:py-16 bg-surface border-b border-outline-variant">
